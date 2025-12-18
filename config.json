@@ -1,0 +1,70 @@
+{
+  "title": "让我给擦边女拍照",
+  "tagline": "成人风格，快门不停",
+  "audio": {
+    "bgm": "assets/audio/bgm.mp3",
+    "hover": "assets/audio/hover.mp3",
+    "click": "assets/audio/click.mp3",
+    "shutter": "assets/audio/shutter.mp3"
+  },
+  "roles": [
+    {
+      "id": "role1",
+      "name": "艾琳娜 (Elena)",
+      "cover": "assets/roles/role1.png",
+      "scenes": [
+        {
+          "id": "scene1",
+          "name": "性感女装",
+          "thumbnail": "assets/scenes/scene1.jpg",
+          "videos": [
+            { "src": "assets/videos/video1.mp4", "goldenStart": 2, "goldenEnd": 4 },
+            { "src": "assets/videos/video2.mp4", "goldenStart": 1, "goldenEnd": 3.5 },
+            { "src": "assets/videos/video3.mp4", "goldenStart": 1, "goldenEnd": 3.5 }
+          ]
+        },
+        {
+          "id": "scene2",
+          "name": "秘密泳池",
+          "thumbnail": "assets/scenes/scene2.jpg",
+          "videos": [
+            { "src": "assets/videos/video2.mp4", "goldenStart": 2, "goldenEnd": 5 },
+            { "src": "assets/videos/video3.mp4", "goldenStart": 3, "goldenEnd": 6 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "role2",
+      "name": "娜塔莎 (Natasha)",
+      "cover": "assets/roles/role2.jpeg",
+      "scenes": [
+        {
+          "id": "scene3",
+          "name": "月光舞台",
+          "thumbnail": "assets/scenes/scene1.jpg",
+          "videos": [
+            { "src": "assets/videos/video1.mp4", "goldenStart": 1.5, "goldenEnd": 4.5 },
+            { "src": "assets/videos/video3.mp4", "goldenStart": 2, "goldenEnd": 6 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "role3",
+      "name": "索菲亚 (Sophia)",
+      "cover": "assets/roles/role3.jpeg",
+      "scenes": [
+        {
+          "id": "scene4",
+          "name": "终极秀场",
+          "thumbnail": "assets/scenes/scene2.jpg",
+          "videos": [
+            { "src": "assets/videos/video2.mp4", "goldenStart": 0.8, "goldenEnd": 3 },
+            { "src": "assets/videos/video3.mp4", "goldenStart": 2.5, "goldenEnd": 5.5 }
+          ]
+        }
+      ]
+    }
+  ]
+}
